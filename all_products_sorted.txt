@@ -1,0 +1,9 @@
+Detail,101,Steel,50,Bolt
+Detail,101,Steel,50,Bolt_M8
+Detail,102,Aluminum,30,Nut
+MechanicalUnit,301,Conveyor,1,8
+MechanicalUnit,307,Robot Arm,2,12
+MechanicalUnit,308,Coupling_A,15,4
+Mechanism,201,Engine,3,Combustion
+Mechanism,205,Motor_Z12,5,Electric
+Mechanism,205,Gearbox,5,Transmission

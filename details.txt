@@ -1,0 +1,2 @@
+101,Steel,50,Bolt
+102,Aluminum,30,Nut

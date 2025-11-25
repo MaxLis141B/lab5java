@@ -1,0 +1,8 @@
+Binary,11
+Binary,101
+Binary,1000
+Binary,1011
+Heximal,A
+Heximal,10
+Heximal,FF
+Heximal,AF10
